@@ -1,0 +1,6 @@
+{
+  "name": "Snake Neuroevolution",
+  "description": "A simulation of snake game trained using neural networks and genetic algorithms (neuroevolution).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
