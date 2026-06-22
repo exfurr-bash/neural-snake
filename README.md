@@ -1,18 +1,19 @@
 # Snake Neuroevolution
 
-Simulação de cobrinha treinada com algoritmo genético e rede neural.
+Snake simulation trained with genetic algorithm and neural network.
 
-## Funcionalidades
+## Features
 
-- População de cobras controladas por redes neurais evoluindo via seleção por torneio e crossover BLX-α
-- 29 inputs sensoriais: raios relativo à direção, vetor da comida, fome, energia, tamanho do corpo
-- Saída contínua com zona morta para virar esquerda/direita/reta
-- Hall of Fame com os 20 melhores genomas
-- Modo teste para carregar e visualizar um modelo salvo
-- Visualizador da topologia da rede neural em tempo real
-- Logs de treinamento com exportação/importação de modelos
+- Population of snakes controlled by neural networks evolving via tournament selection and BLX-α crossover
+- 29 sensory inputs: direction-relative rays, food vector, hunger, energy, body length
+- Continuous output with dead zone for turning left/right/straight
+- Hall of Fame with top 20 genomes
+- Test mode to load and visualize a saved model
+- Real-time neural network topology viewer
+- Training logs with model export/import
+- A lot of bugs
 
-## Como rodar
+## How to run
 
 ```bash
 npm install
