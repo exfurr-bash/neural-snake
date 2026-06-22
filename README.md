@@ -1,20 +1,26 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Snake Neuroevolution
 
-# Run and deploy your AI Studio app
+Simulação de cobrinha treinada com algoritmo genético e rede neural.
 
-This contains everything you need to run your app locally.
+## Funcionalidades
 
-View your app in AI Studio: https://ai.studio/apps/c3eb17b6-2669-4060-ac53-665c8acb2e03
+- População de cobras controladas por redes neurais evoluindo via seleção por torneio e crossover BLX-α
+- 29 inputs sensoriais: raios relativo à direção, vetor da comida, fome, energia, tamanho do corpo
+- Saída contínua com zona morta para virar esquerda/direita/reta
+- Hall of Fame com os 20 melhores genomas
+- Modo teste para carregar e visualizar um modelo salvo
+- Visualizador da topologia da rede neural em tempo real
+- Logs de treinamento com exportação/importação de modelos
 
-## Run Locally
+## Como rodar
 
-**Prerequisites:**  Node.js
+```bash
+npm install
+npm run dev
+```
 
+## Build
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npx tsc --noEmit && npx vite build
+```
